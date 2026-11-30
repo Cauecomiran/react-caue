@@ -6,10 +6,12 @@ import Person from "../components/person";
 export default function DbzPage(){
 
     return(
-        <div className="dbz-page">
+        <div className="dbz-page page">
 
-            <NavigateButton caminho="/filme" nome="Filmes"/>
-            <NavigateButton caminho="/" nome="/Pikomon"/>
+            <nav className="navegacao">
+                <NavigateButton caminho="/filme" nome="Filmes"/>
+                <NavigateButton caminho="/" nome="/Pikomon"/>
+            </nav>
 
             <div>
                 <Person/>

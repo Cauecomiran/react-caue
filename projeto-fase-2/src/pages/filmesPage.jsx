@@ -9,11 +9,11 @@ export default function FilmesPage(){
 
     return(
         <section>
-            <div>
-                <div className="navegacao">
+            <div className="page">
+                <nav className="navegacao">
                     <NavigateButton caminho="/dbz" nome="Dragon Ball Z"/>
                     <NavigateButton caminho="/" nome="PIKOMON"/>
-                </div>
+                </nav>
 
                 <h1>
                     Filmes!
