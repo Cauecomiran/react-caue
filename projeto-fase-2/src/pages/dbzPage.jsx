@@ -10,7 +10,7 @@ export default function DbzPage(){
 
             <nav className="navegacao">
                 <NavigateButton caminho="/filme" nome="Filmes"/>
-                <NavigateButton caminho="/" nome="/Pikomon"/>
+                <NavigateButton caminho="/" nome="Pikomon"/>
             </nav>
 
             <div>
