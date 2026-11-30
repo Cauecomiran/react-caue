@@ -80,16 +80,52 @@ ul{
   gap: 12px;
 }
 
-.filme-container{
-  display: flex;
-  gap: 50px;
-  justify-content: center;
+.poke-box{
+  border: solid 1px;
+  border-radius: 10px;
+  padding: 20px;
 }
 
-.filme-container div{
+.poke-container{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: stretch;
+  gap: 30px;
+}
+
+.poke-container .poke-box{
+  min-height: 330px;
+}
+
+.card-conteudo{
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  justify-content: center;
+  gap: 30px;
+}
+
+.card-stats{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+}
+
+.filme-container{
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.filme-container > div{
   border: solid 1px ;
   border-radius: 10px;
   padding: 20px;
+  width: 300px;
 
   display: flex;
   flex-direction: column;
@@ -97,12 +133,19 @@ ul{
 }
 
 .stats-menu{
-  width: 250px;
-  margin: 6px auto;
+  width: 200px;
+  margin: 4px auto;
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 4px;
+}
+
+.stat-label{
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
 }
 
 .stat-bar{

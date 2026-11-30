@@ -12,7 +12,7 @@ export default function PokeAPI(){
     }
 
     return(
-        <div>
+        <div className="poke-box">
             <h2>
                 Meu PIKOMON
             </h2>

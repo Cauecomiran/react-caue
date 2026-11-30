@@ -23,15 +23,17 @@ export default function PokeRandomAPI(){
     }
     
     return(
-        <div className="pokemonRandom">
-            <button onClick={()=> setId( Math.ceil(Math.random()* 1025))}>Randomizar PIKOMON</button>
+        <div className="poke-container">
+            <div className="pokemonRandom poke-box">
+                <button onClick={()=> setId( Math.ceil(Math.random()* 1025))}>Randomizar PIKOMON</button>
 
-            <div>
-                Nome: {req.name}
-                <img src={req.sprites.front_default}
-                className="poke"
-                width='180'
-                alt="" />
+                <div>
+                    Nome: {req.name}
+                    <img src={req.sprites.front_default}
+                    className="poke"
+                    width='180'
+                    alt="" />
+                </div>
             </div>
 
             <PokeCard req = { req }/>

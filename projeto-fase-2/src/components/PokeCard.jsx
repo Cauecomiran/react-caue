@@ -6,24 +6,31 @@ export default function PokeCard({req}){
     const [card, setCard] = useState(null)
     
     return(
-        <div className="pokemonRandom">
-            <button onClick={()=> setCard(req)}>EU ESCOLHO VOCÊ!</button>
+        <div className="card-conteudo">
+            <div className="pokemonRandom poke-box">
+                <button onClick={()=> setCard(req)}>EU ESCOLHO VOCÊ!</button>
 
-            {!card && <div>Capture seu primeiro PIKOMON</div>}
+                {!card && <div>Capture seu primeiro PIKOMON</div>}
 
-            {card&& 
+                {card && 
+                    <div>
+                        Nome: {card.name}
+                        <img src={card.sprites.front_default}
+                        className="poke"
+                        width='180'
+                        alt="" />
+                    </div>
+                }
+            </div>
 
-                <div>
-                    Nome: {card.name}
-                    <img src={card.sprites.front_default}
-                    className="poke"
-                    width='180'
-                    alt="" />
-
-                     {card.stats.map((stat) => (
-                        <div className="stats-menu">
-                            <span>{stat.stat.name}</span>
-                            <span>{stat.base_stat}</span>
+            {card &&
+                <div className="card-stats poke-box">
+                    {card.stats.map((stat) => (
+                        <div key={stat.stat.name} className="stats-menu">
+                            <div className="stat-label">
+                                <span>{stat.stat.name}</span>
+                                <span>{stat.base_stat}</span>
+                            </div>
                             
                             <div className="stat-bar">
                                 <div
@@ -36,7 +43,6 @@ export default function PokeCard({req}){
 
                         </div>
                     ))}
-
                 </div>
             }
         </div>

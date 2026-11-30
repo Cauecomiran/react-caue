@@ -19,8 +19,10 @@ export default function FilmesPage(){
                     Filmes!
                 </h1>
 
-                <Filme/>
-                <BuscarFilme/>
+                <div className="filme-container">
+                    <Filme/>
+                    <BuscarFilme/>
+                </div>
 
             </div>
         </section>
