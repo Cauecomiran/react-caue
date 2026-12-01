@@ -25,7 +25,7 @@ export default function BuscarFilme(){
     return(
         <div>
             <h2>
-                Pesquise seu filme:
+                Pesquise seu filme: lalalalala
             </h2>
            <input type="text"
            placeholder="Digite um filme..."
