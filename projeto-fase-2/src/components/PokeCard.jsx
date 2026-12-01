@@ -25,6 +25,7 @@ export default function PokeCard({req}){
 
             {card &&
                 <div className="card-stats poke-box">
+                    <h2>Status</h2>
                     {card.stats.map((stat) => (
                         <div key={stat.stat.name} className="stats-menu">
                             <div className="stat-label">

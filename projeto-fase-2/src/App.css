@@ -73,17 +73,34 @@ ul{
   margin: 10px auto;
 }
 
-.pokemonRandom, .poke-page, .filme{
+.pokemonRandom, .filme{
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 12px;
 }
 
+.poke-page{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: stretch;
+  gap: 16px;
+}
+
 .poke-box{
   border: solid 1px;
   border-radius: 10px;
-  padding: 20px;
+  padding: 15px;
+  width: 230px;
+  min-height: 360px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.poke-box h2, .poke-box h3, .poke-box p{
+  margin: 4px 0;
 }
 
 .poke-container{
@@ -91,11 +108,7 @@ ul{
   flex-direction: row;
   justify-content: center;
   align-items: stretch;
-  gap: 30px;
-}
-
-.poke-container .poke-box{
-  min-height: 330px;
+  gap: 16px;
 }
 
 .card-conteudo{
@@ -103,14 +116,14 @@ ul{
   flex-direction: row;
   align-items: stretch;
   justify-content: center;
-  gap: 30px;
+  gap: 16px;
 }
 
 .card-stats{
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  gap: 6px;
+  justify-content: flex-start;
+  gap: 8px;
 }
 
 .filme-container{
@@ -133,7 +146,7 @@ ul{
 }
 
 .stats-menu{
-  width: 200px;
+  width: 100%;
   margin: 4px auto;
   display: flex;
   flex-direction: column;

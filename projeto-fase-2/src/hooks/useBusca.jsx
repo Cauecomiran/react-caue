@@ -23,7 +23,7 @@ export default function useBusca(url, name ){
         }
 
         getReq()
-    },[req])
+    },[url])
 
     return{req, loading, erro,}
 }

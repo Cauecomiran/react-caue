@@ -4,7 +4,7 @@ import useBusca from "../hooks/useBusca";
 
 export default function PokeAPI(){
 
-    const {req, loading, erro} = useBusca("https://pokeapi.co/api/v2/pokemon/8", "")
+    const {req, loading, erro} = useBusca("https://pokeapi.co/api/v2/pokemon/303", "")
 
 
     if(loading){
